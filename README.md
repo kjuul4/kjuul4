@@ -1,16 +1,22 @@
-## Hi there 👋
+<div align="center">
+  <a href="https://github.com/kjuul4">
+  <img  src="https://raw.githubusercontent.com/MannuVilasara/MannuVilasara/f2d01ce2f26022eba3a758b7cae35779dcea97cd/grid-snake.svg"
+       alt="snake" /></a>
+</div>
 
-<!--
-**kjuul4/kjuul4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-----
+```console
+kjuul4@kjuul4:~$ neofetch
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+      ▄▄▀▀▀▀▄▄                          kjuul4@kjuul4
+     ▀▀▀▀▀▀▀▀▀▀                 ─────────────────────────── 
+    ▀▀▀▀▀▀▀▀▀▀▀▀                 -> Linux 6.14.0-37-generic
+  ▄▄▀▀▀▀▀▀▀▀▀▀▀▀                 -> Mutter (Wayland)
+▄▀▀▀▀▀▀▀▀▀▀▀▀▀▀                  -> zsh 5.9
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▄▄▄▄▄             -> kitty 0.32.2
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▄         󰍛  -> 1.26 GiB / 15.38 GiB
+  ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀         󰔛  -> 29 mins
+     ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀          ─────────────────────────── 
+       ▀▀▀▀▀▀▀▀▀▀▀▀▀                             
+        ▀▀  ▀▀▀▀                     
+```
