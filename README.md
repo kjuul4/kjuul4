@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/kjuul4">
-  <img  src="https://raw.githubusercontent.com/MannuVilasara/MannuVilasara/f2d01ce2f26022eba3a758b7cae35779dcea97cd/grid-snake.svg"
+  <img  src="https://github.com/kjuul4/kjuul4/blob/7f30c48ffc70f75859dcc489ef78677958340904/grid-snake.svg"
        alt="snake" /></a>
 </div>
 
