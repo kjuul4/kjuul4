@@ -6,24 +6,19 @@
 
 -----
 ```console
-kjuul4@kjuul4:~$ neofetch
-
-                             ....              -- DISTRO --  Ubuntu 24.04.3 LTS (Noble Numbat) x86_64
-              .',:clooo:  .:looooo:.           │  Linux 6.14.0-37-generic
-           .;looooooooc  .oooooooooo'          │  2889 (dpkg), 7 (flatpak), 11 (snap)
-        .;looooool:,''.  :ooooooooooc          │  zsh 5.9
-       ;looool;.         'oooooooooo,          -- DE/WM -- Mutter (Wayland)
-      ;clool'             .cooooooc.  ,,       │ (Modded) Catppuccin-Macchiato-Standard-Lavender-dark
-         ...                ......  .:oo,      │ Tela-circle-purple [GTK2/3/4]
-  .;clol:,.                        .loooo'     │ Bibata-Modern-Ice (24px)
- :ooooooooo,                        'ooool     │ FantasqueSansMNFM-Bold (16pt)
-'ooooooooooo.                        loooo.    │ kitty 0.32.2
-       ...                         ,ooool.     │ 1920x1080 @ 60Hz, 1920x1080 @ 60Hz
-      ;ooooo:.           ;oooooooc.  :l.       │ 764.00 KiB / 6.00 GiB (0%)
-         .:ooooooolc:. .ooooooooooo'           │ 1920x1080 in 14", 60 Hz [Built-in]
-           .':loooooo;  ,oooooooooc            │ 1920x1080 in 15", 60 Hz [External] *
-               ..';::c'  .;loooo:'             -- AUDIO -- Built-in Audio Analog Stereo
-                                              ------------------------------------------
-
-            
+                 -`                     kjuul4@archlinux
+                 .o+`                    ----------------
+                `ooo/                    OS: Arch Linux x86_64
+              `+oooooo:                  Kernel: Linux 6.18.9-arch1-2
+              -+oooooo+:                 Uptime: 1 hour, 2 mins
+            `/:-:++oooo+:                Packages: 824 (pacman), 14 (flatpak)
+           `/++++/+++++++:               Shell: bash 5.3.9
+        ./ooosssso++osssssso+`           DE: KDE Plasma 6.6.0
+       .oossssso-````/ossssss+`          WM: KWin (Wayland)
+     :osssssss/        osssso+++.        Theme: Breeze (Dark) [Qt], Breeze-Dark [GTK2], Breeze [GTK3/4]
+    /ossssssss/        +ssssooo/-        Icons: Papirus-Dark [Qt], Papirus-Dark [GTK2/3/4]
+  `/ossssso+/:-        -:/+osssso+-      Font: Noto Sans (10pt) [Qt], Noto Sans (10pt) [GTK2/3/4]
+`++:.                           `-/+/    Terminal: konsole 25.12.2
+                                         Memory: 5.14 GiB / 15.38 GiB (33%)
+                                         Locale: pl_PL.UTF-8      
 ```
